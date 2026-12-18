@@ -1,0 +1,23 @@
+# Presentations, articles, and Office lock files (kept local)
+*.pptx
+*.docx
+*.pdf
+~$*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Trained model artifacts (generated during Colab training)
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
